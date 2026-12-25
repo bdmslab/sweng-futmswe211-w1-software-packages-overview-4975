@@ -2,109 +2,48 @@
 
 Answer reflection questions and explanations here. They are marked together with your code.
 
-SWE 211 – Application Packages
-Lab 1: Software Packages Overview
-
-Name: Badamasi Ibrahim Mohammed
-Matric No: 2025/1/104230sw
-Due: 27 December 2026
-
 1. Computer Specifications
 
-Operating System: Windows 10 pro.
-Processor: Intel core i3.
-RAM: 4 GB.
-Free Storage: 256 GB.
+- Operating System: Windows 10
+- Processor: Intel Core i5 (confirm exact model)
+- RAM: 4 GB
+- Free Storage: To be confirmed
 
-2. Installed Applications
+2. Software Classification
 
-1. Microsoft Windows
-Category: System
- 
-Licence: Proprietary 
-
-Use: Runs the computer
-
-3. Google Chrome
-Category: Application
-
-Licence: Freeware 
-
-Use: Browsing
-
-5. Microsoft Word
-Category: Application
-
-Licence: Proprietary 
-
-Use: Typing documents
-
-7. Microsoft Excel
-Category: Application
-
-Licence: Proprietary
-
-Use: Calculations
-
-9. Microsoft PowerPoint
-Category: Application
-
-Licence: Proprietary 
-
-Use: Presentations
-
-11. Visual Studio Code
-Category: Application
-
-Licence: Freeware 
-
-Use: Writing code
-
-13. VLC Media Player
-Category: Application
-
-Licence: Open source 
-
-Use: Playing music and videos
-
-15. 7-Zip
-Category: Utility
-
-Licence: Open source 
-
-Use: Zipping and unzipping files
-
-17. Windows Defender
-Category: Utility
-
- Licence: Proprietary | Use: Virus protection
-
-19. Brave browser 
-Category: Application
-
-Licence: Open source 
-
-Use: Web browsing 
+| Name | Category | Licence | Main Use |
+|---|---|---|---|
+| Windows 10 | System | Proprietary | Runs the computer |
+| Chrome | Application | Freeware | Browsing |
+| Word | Application | Proprietary | Writing documents |
+| Excel | Application | Proprietary | Calculations |
+| PowerPoint | Application | Proprietary | Presentations |
+| VS Code | Application | Open source | Writing code |
+| VLC | Application | Open source | Playing media |
+| 7-Zip | Utility | Open source | File compression |
+| Windows Defender | Utility | Proprietary | Computer security |
+| Ubuntu | System | Open source | Operating system |
 
 3. Folder Structure
 
-I created a main folder named SWE211 with 15 subfolders, Lab01 to Lab15.
+Created folders from SWE211/Lab01 to SWE211/Lab15.
 
-4. Files Created
+4. Application Package Files
 
-I saved a Word document, an Excel spreadsheet and a PowerPoint presentation in Lab01.
-
+- Word processor: Document file
+- Spreadsheet: Excel file
+- Presentation: PowerPoint file
 5. Questions
 
-How does system software differ from application software?
+ 1. Difference between system and application software
 
-System software controls the computer itself and lets other programs run on it, for example Windows and device drivers. Application software is what we use to get a particular task done, like typing in Word or browsing with Chrome.
+System software manages computer hardware and resources, while application software helps users perform tasks such as writing, browsing and calculations.
 
-Give two advantages of open-source software.
+ 2. Two advantages of open-source software
 
-1. It is usually free, so students and small businesses can save money.
-2. The source code is available, so people can study it, fix problems or change it to suit them, as long as they follow the licence.
+- It is often free to use.
+- Users can modify and improve its source code.
 
 6. Conclusion
 
-In this lab, I learnt the difference between system and application software. I also saw that programs come with different licences, and that keeping each lab in its own folder makes my work easier to find.
+The practical helped me understand software classification, identify application packages and organize files for laboratory work.
