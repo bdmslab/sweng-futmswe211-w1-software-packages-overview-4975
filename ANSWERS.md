@@ -5,9 +5,9 @@ Answer reflection questions and explanations here. They are marked together with
 1. Computer Specifications
 
 - Operating System: Windows 10
-- Processor: Intel Core i5 (confirm exact model)
+- Processor: Intel Core i3 
 - RAM: 4 GB
-- Free Storage: To be confirmed
+- Free Storage: 256 GB
 
 2. Software Classification
 
